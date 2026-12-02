@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/ctrljason/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=fff&style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:yeisondamosquera@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=fff&style=for-the-badge" alt="Gmail"></a>
   <a href="https://wa.link/ygzb40" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=fff&style=for-the-badge" alt="WhatsApp"></a>
-  <a href="https://ctrljason.vercel.app/es/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=fff&style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://portafolio-gilt-pi-24.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=fff&style=for-the-badge" alt="Portfolio"></a>
 </p>
 
 ---
@@ -30,7 +30,7 @@ Full Stack Developer based in Bogotá. Currently building at **WindMar Home**, w
 
 ## Currently Building
 
-- **[Portfolio](https://ctrljason.vercel.app/es/)** — Personal site built with Astro + Tailwind, space-themed visual identity
+- **[Portfolio](https://portafolio-gilt-pi-24.vercel.app)** — Personal site built with Astro + Tailwind, space-themed visual identity
 - **Personal finance manager** — Side project to track and plan my own finances
 
 ---
