@@ -1,248 +1,77 @@
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/header.svg"/>
-</div>
-
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Building+scalable+web+applications;React+%7C+NestJS+%7C+TypeScript;Full+Stack+Developer" alt="Typing SVG" /></a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ctrljason/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=fff&style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:yeisondamosquera@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=fff&style=for-the-badge" alt="Gmail"></a>
-  <a href="https://wa.link/ygzb40" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=fff&style=for-the-badge" alt="WhatsApp"></a>
-  <a href="https://portafolio-gilt-pi-24.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=fff&style=for-the-badge" alt="Portfolio"></a>
-</p>
-
----
-
-## About Me
-
-Full Stack Developer based in Bogotá. Currently building at **WindMar Home**, where I'm developing an internal Client Portal with Next.js + NestJS — integrating Twilio (SMS), SendGrid (email), AWS S3 (media), and PostgreSQL with Prisma. Previously spent a year at CloudCity Colombia delivering production work for clients like Cámara de Comercio de Bogotá, ANLA, and IDRD.
-
-- **Current Role:** Full Stack Developer at WindMar Home (Feb 2026 - Present)
-- **Previously:** Full Stack Developer at CloudCity Colombia (Jan 2025 - Dec 2025)
-- **Experience:** Production applications for government and private-sector clients
-- **Currently Learning:** English (A2 → B1), System Design patterns
-- **Off-keyboard:** Videogames and manga
-- **Approach:** Solve problems pragmatically, keep learning, deliver results
-
----
-
-## Currently Building
-
-- **[Portfolio](https://portafolio-gilt-pi-24.vercel.app)** — Personal site built with Astro + Tailwind, space-themed visual identity
-- **Personal finance manager** — Side project to track and plan my own finances
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,javascript,typescript,react,next&theme=dark" alt="Frontend Skills"/>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/hero-movil.svg">
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/hero.svg" width="100%" alt="Yeison Mosquera, desarrollador full stack. Construyo desde el borde del universo. Plataformas, dashboards, e-commerce y videojuegos.">
+</picture>
 </p>
 
-### Backend
+Trabajo en **WindMar Home** desde febrero de 2026. Antes pasé un año en **CloudCity Colombia**, con entregas para la Cámara de Comercio de Bogotá y otros clientes del sector público y privado.
+
+He pasado por plataformas, migraciones, videojuegos educativos y e-commerce, moviéndome entre frontend, backend y base de datos según lo que cada sistema necesita. El hilo común: escribir código que otra persona pueda leer un martes por la mañana sin maldecir mi nombre.
+
+**[Ver portafolio](https://portafolio-gilt-pi-24.vercel.app/es/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ctrljason/) &nbsp;·&nbsp; [Correo](mailto:yeisondamosquera@gmail.com) &nbsp;·&nbsp; [WhatsApp](https://wa.link/ygzb40)
+
+## Stack
+
 <p>
-  <img src="https://skillicons.dev/icons?i=express,nestjs,django&theme=dark" alt="Backend Skills"/>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/stack-movil.svg">
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/stack.svg" width="100%" alt="Frontend: TypeScript, React, Next.js, Astro, Tailwind CSS y TanStack Query. Backend: NestJS, Express y Django. Videojuegos: Godot 4. Datos: PostgreSQL, Prisma, MongoDB y AWS S3. Entrega: Git, GitHub Actions, Docker y Jest.">
+</picture>
 </p>
 
-### Database & Tools
+Ahora estudio inglés (de A2 a B1) y diseño de sistemas.
+
+## Proyectos
+
+### Aprende Jugando, para la Cámara de Comercio de Bogotá
+
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,prisma,git,github,vite,bun,postman&theme=dark" alt="Database & Tools"/>
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/aprende-jugando-inicio.webp" width="49%" alt="Pantalla de inicio del juego Mi primer negocio">
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/aprende-jugando-mapa.webp" width="49%" alt="Mapa del juego con caminos, negocios y personajes">
 </p>
 
-### Other
+Tres videojuegos sobre ahorro, emprendimiento y formalización, publicados en el portal infantil y juvenil de la Cámara. Aprendí Godot desde cero para hacerlos. Guardan el avance y entregan un certificado al terminar.
+
+**[Jugar en ccb.org.co](https://www.ccb.org.co/camara-comercio-bogota/portal-infantil-y-juvenil/ninos-y-jovenes/aprende-jugando)** &nbsp;·&nbsp; `Godot 4` `GDScript` `JavaScript` &nbsp;·&nbsp; CloudCity, 2025
+
+### WindMar Home: calculadora solar y portal de clientes
+
 <p>
-  <img src="https://skillicons.dev/icons?i=godot,wordpress&theme=dark" alt="Other Skills"/>
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=fff&style=for-the-badge" alt="Cloudinary"/>
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/windmar-calculadora.webp" width="49%" alt="Calculadora solar con la factura mensual, el ahorro y los años para recuperar la inversión">
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/windmar-detalle.webp" width="49%" alt="Gráfico del ahorro acumulado y tabla año a año">
 </p>
 
-</div>
+En [windmar.com](https://windmar.com), hecho con Astro, desarrollé la calculadora que estima cuánto ahorra una casa con placas solares en 25 años. También trabajo en el portal de clientes, con Next.js y NestJS, que envía SMS y correos, guarda archivos en AWS S3 y usa PostgreSQL con Prisma. Reviso PR de otras personas antes de que se publiquen.
 
----
+`Astro` `React` `Next.js` `NestJS` `PostgreSQL` `Prisma` `AWS S3` &nbsp;·&nbsp; WindMar Home, 2026
 
-## Featured Projects
+### PurePetFood, tienda para mascotas
 
-### Educational Games Suite — Cámara de Comercio Bogotá
-**3 entrepreneurship games | Godot Engine**
-
-Developed 3 interactive educational games about entrepreneurship for the "Aprende Jugando" portal.
-
-- Full game development in Godot Engine 4 with GDScript
-- Modular architecture with reusable components
-- Player progress save system, Google Analytics integration
-- HTML certificate generation on completion
-
-**Stack:** Godot 4, GDScript, JavaScript, HTML, Google Analytics
-
-**Live:** [ccb.org.co/aprende-jugando](https://www.ccb.org.co/camara-comercio-bogota/portal-infantil-y-juvenil/ninos-y-jovenes/aprende-jugando)
-
----
-
-### Falcon — Platform Refactoring
-**Airport wheelchair service management platform**
-
-Refactored a production React application to improve maintainability and performance.
-
-**Frontend:**
-- Created custom hooks for code reusability
-- Refactored unnecessary contexts and implemented proper authentication/entity contexts
-- Integrated TanStack Query for API call optimization
-- Implemented lazy loading for heavy dashboard metrics
-
-**Backend:**
-- Separated controllers, services, and repositories (Repository pattern with Mongoose)
-- Optimized MongoDB indexes for heavy queries
-
-**Result:** Clean, maintainable architecture deployed to production
-
-**Stack:** React, TypeScript, Express, MongoDB, TanStack Query
-
----
-
-### Moodle Migration — ANLA
-**Complete LMS platform migration**
-
-Migrated thousands of records from MySQL to PostgreSQL for government client ANLA.
-
-- Converted MySQL data to PostgreSQL (reviews, blogs, contacts, site configurations)
-- Migrated users using Moodle's native tools
-- Installed modern plugins based on existing ones
-- Created custom PHP 8 plugin for user reports and surveys
-
-**Stack:** Moodle, PostgreSQL, MySQL, PHP 8, Claude Studio
-
----
-
-### PurePetFood — E-commerce Platform
-**Pet food e-commerce** *(Independent Project)*
-
-Full-stack platform for natural pet food sales with complete admin panel.
-
-- Product catalog management
-- Shopping cart and checkout flow
-- Admin dashboard for orders, products, and users
-- Image management with Cloudinary
-
-**Stack:** React, TypeScript, NestJS, Prisma, PostgreSQL, Cloudinary
-
-**Live:** [purepetfood.com.co](https://www.purepetfood.com.co/)
-
----
-
-### Hogar Abuela Sara
-**Senior care landing page** *(Independent Project)*
-
-Responsive informational website for senior care services.
-
-- Clean, accessible UI
-- Contact form with email integration (Django API + Nodemailer)
-
-**Stack:** React, JavaScript, Django, Nodemailer
-
-**Live:** [gerontologicoabuelasara.com.co](https://gerontologicoabuelasara.com.co/)
-
----
-## Weekly Development Breakdown
-
-<!--START_SECTION:waka-->
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                841 commits         ██████░░░░░░░░░░░░░░░░░░░   24.50 % 
-🌆 Daytime                1349 commits        ██████████░░░░░░░░░░░░░░░   39.31 % 
-🌃 Evening                818 commits         ██████░░░░░░░░░░░░░░░░░░░   23.83 % 
-🌙 Night                  424 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   671 commits         █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
-Tuesday                  730 commits         █████░░░░░░░░░░░░░░░░░░░░   21.27 % 
-Wednesday                380 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-Thursday                 450 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
-Friday                   394 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
-Saturday                 273 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
-Sunday                   534 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/Bogota
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-🐱‍💻 Projects: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in TypeScript** 
-
-```text
-TypeScript               21 repos            ████████████░░░░░░░░░░░░░   48.84 % 
-Python                   9 repos             █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
-JavaScript               8 repos             █████░░░░░░░░░░░░░░░░░░░░   18.60 % 
-GDScript                 2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
-```
-
-
-
-
-<!--END_SECTION:waka-->
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CtrlJason&theme=transparent" alt="GitHub Stats" width="49%">
-  <img src="https://streak-stats.demolab.com/?user=CtrlJason&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" width="49%">
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CtrlJason&theme=github-dark&hide_border=true&color=58a6ff&line=58a6ff&point=ffffff&radius=16" alt="Activity Graph" width="98%">
-</div>
-
----
-
-## What I Bring
-
-- **Fast Learner:** Learned Godot Engine from scratch to deliver 3 games in production
-- **Code Quality:** Experience refactoring legacy code into clean, maintainable architectures
-- **Full-Stack:** Comfortable across frontend, backend, and databases
-- **Problem Solver:** Adapted to different tech stacks and project requirements
-- **Production Experience:** Shipped applications for government and private sector clients
-
----
-
-## 📬 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ctrljason/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=fff&style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:yeisondamosquera@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=fff&style=for-the-badge" alt="Gmail"></a>
-  <a href="https://wa.link/ygzb40" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=fff&style=for-the-badge" alt="WhatsApp"></a>
-  <a href="https://ctrljason.vercel.app/es/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=fff&style=for-the-badge" alt="Portfolio"></a>
+<p>
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/purepetfood-inicio.webp" width="49%" alt="Página de inicio de la tienda con un perro sobre fondo amarillo">
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/purepetfood-productos.webp" width="49%" alt="Panel de administración con la tabla de productos, precios y existencias">
 </p>
 
-<p align="center">
-  <i>Open to opportunities in Colombia and remote | English A2 → B1</i>
+Plataforma hecha desde cero: catálogo con búsqueda y filtros, carrito, ficha de cada mascota con peso e historial clínico, y un panel para administrar productos e inventario. La contraseña se recupera con un código por correo.
+
+`React` `TanStack Query` `NestJS` `Prisma` `PostgreSQL` `Cloudinary` &nbsp;·&nbsp; Proyecto independiente, 2025
+
+### BiMEET, baldosa que genera energía al pisarla
+
+<p>
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/bimeet-panel.webp" width="49%" alt="Panel en tiempo real con pisadas por minuto, total y energía generada">
+  <img src="https://raw.githubusercontent.com/CtrlJason/CtrlJason/main/assets/bimeet-inicio.webp" width="49%" alt="Página de inicio de BiMEET">
 </p>
+
+El sensor envía cada pisada a una API en NestJS, que la guarda en MongoDB y la manda al panel por WebSocket para verla en tiempo real. Es un proyecto en equipo: yo programé la web, la API y el panel.
+
+`React` `NestJS` `Socket.IO` `MongoDB` `Prisma` `Chart.js` &nbsp;·&nbsp; Prototipo, 2025
+
+### Falcon, servicio de sillas de ruedas en aeropuertos
+
+Refactor de una aplicación en producción. En el frontend reorganicé los contextos de autenticación y entidades, y pasé las llamadas a TanStack Query. En el backend separé controladores, servicios y repositorios, y ajusté los índices de MongoDB para las consultas más pesadas.
+
+`React` `TypeScript` `Express` `MongoDB` `TanStack Query` &nbsp;·&nbsp; CloudCity, 2025
+
+<sub>Las capturas de los paneles de PurePetFood y BiMEET usan datos de ejemplo.</sub>
